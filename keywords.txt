@@ -1,0 +1,27 @@
+# Syntax coloring map for the OTA library
+
+# Classes and types (KEYWORD1)
+OTA	KEYWORD1
+OtaUpdater	KEYWORD1
+WiFiConnection	KEYWORD1
+SerialOtaLogger	KEYWORD1
+NetworkConnection	KEYWORD1
+UpdateService	KEYWORD1
+OtaEventListener	KEYWORD1
+OtaUpdateType	KEYWORD1
+OtaError	KEYWORD1
+
+# Methods (KEYWORD2)
+begin	KEYWORD2
+handle	KEYWORD2
+connected	KEYWORD2
+started	KEYWORD2
+ready	KEYWORD2
+state	KEYWORD2
+setListener	KEYWORD2
+setPort	KEYWORD2
+describe	KEYWORD2
+onOtaStart	KEYWORD2
+onOtaProgress	KEYWORD2
+onOtaEnd	KEYWORD2
+onOtaError	KEYWORD2
