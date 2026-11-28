@@ -226,6 +226,7 @@ Callbacks run inside `OTA::handle()`. Keep them short and non-blocking.
 ## Project layout
 
 ```
+LICENSE              MIT license text
 library.properties   Arduino library metadata
 keywords.txt         IDE syntax highlighting
 src/                 Library sources
@@ -235,5 +236,4 @@ examples/CustomListener  Custom listener + lower-level API
 
 ## License
 
-This repository does not include a license file yet. Until one is added,
-all rights are reserved by the author.
+Released under the [MIT License](LICENSE).
